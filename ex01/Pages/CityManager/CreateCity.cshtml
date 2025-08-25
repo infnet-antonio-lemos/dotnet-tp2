@@ -1,0 +1,22 @@
+﻿@page
+@model YourProjectNamespace.Pages.CityManager.CreateCityModel
+@{
+    ViewData["Title"] = "Create City";
+}
+
+<h2>Create City</h2>
+
+<form method="post">
+    <div>
+        <label asp-for="CityName">City Name:</label>
+        <input asp-for="CityName" />
+    </div>
+    <button type="submit">Submit</button>
+</form>
+
+@if (Model.IsSubmitted)
+{
+    <div>
+        <strong>Submitted City Name:</strong> @Model.CityName
+    </div>
+}
